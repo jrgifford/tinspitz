@@ -15,7 +15,7 @@ Gem::Specification.new do |gem|
     gem.add_dependency 'backports', '2.3.0'
   end
   gem.add_development_dependency 'require_relative', '1.0.3'
-  gem.add_development_dependency 'rake', '0.9.2.2'
+  gem.add_development_dependency 'rake', '12.3.3'
   gem.add_development_dependency 'guard', '1.2.3'
   gem.add_development_dependency 'guard-minitest', '0.5.0'
   gem.add_dependency 'facter', '1.6.2'
